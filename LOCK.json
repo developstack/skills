@@ -1,12 +1,12 @@
 {
-  "version": "2026-11-29",
+  "version": "2026-11-30",
   "skills": {
     "academy-guide": {
       "source": "https://github.com/anthropics/skills",
       "ref": "main",
       "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
       "path": "skills/academy-guide",
-      "sha256": "c75ce6627af6bcab73e16fe6412c3781a2774087738ccead38a01a28488e26dc",
+      "sha256": "c82d95ab3a17658bffbf01d6f58960ff0593998ca5d505d8db87fa95f94c224b",
       "license": "Complete terms in LICENSE.txt"
     },
     "algorithmic-art": {
@@ -14,7 +14,7 @@
       "ref": "main",
       "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
       "path": "skills/algorithmic-art",
-      "sha256": "ea1dcf1b2193dce7d6d8422afe2ee88dd0778244999c298f887714f0ccb89d29",
+      "sha256": "b34501cb24e0a47bfbed456ffe9a97528614294144cf7d321779b23fd4d5aee5",
       "license": "Complete terms in LICENSE.txt"
     },
     "brand-guidelines": {
@@ -22,7 +22,7 @@
       "ref": "main",
       "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
       "path": "skills/brand-guidelines",
-      "sha256": "ff1ff023c8a856ce5bf1c0d031ef692e58f02f66789089ba46e2076d8409268b",
+      "sha256": "e5a5c2da8f1076c0b95693924ec33f9f9bb55ddc82a7c4bc3e29a989efa2a274",
       "license": "Complete terms in LICENSE.txt"
     },
     "canvas-design": {
@@ -30,7 +30,7 @@
       "ref": "main",
       "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
       "path": "skills/canvas-design",
-      "sha256": "5a885685498bd57045008eb16b6ab8561bcf4f63287117f10e929a547801f664",
+      "sha256": "0b64a6c232adc22e13e9873e271968b3bccc2122298b44bf1ee091346bbfae3b",
       "license": "Complete terms in LICENSE.txt"
     },
     "claude-api": {
@@ -38,7 +38,7 @@
       "ref": "main",
       "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
       "path": "skills/claude-api",
-      "sha256": "dda5625601974dca06d25dd8f6871b0d12cba959b2c4ff1969d43e1e3f5d4ccf",
+      "sha256": "c608ce395e8306701186e2720c2b856b0264ee929a7fc8a9de709c8f3e91decb",
       "license": "Complete terms in LICENSE.txt"
     },
     "discernment-nudge": {
@@ -46,7 +46,7 @@
       "ref": "main",
       "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
       "path": "skills/discernment-nudge",
-      "sha256": "e7953df773169d04c914ecd35ea89d730889665170817fad8d9290c5d29844ae",
+      "sha256": "590c53200f23f8f9c51820efa883126f7e8d104520ae708b3bf50d928f802c9d",
       "license": "Complete terms in LICENSE.txt"
     },
     "doc-coauthoring": {
@@ -54,7 +54,7 @@
       "ref": "main",
       "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
       "path": "skills/doc-coauthoring",
-      "sha256": "0447be112d94859faffad8093e2b770d93f3ebe1bd89d2a369e6290962c03632",
+      "sha256": "dcd9e345d2cd97634461e856ee7899a84d207cdb40f31cca1780d6293785ae0c",
       "license": ""
     },
     "docx": {
@@ -62,7 +62,7 @@
       "ref": "main",
       "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
       "path": "skills/docx",
-      "sha256": "00a38f62aec2d289470486fc4fb161b4537be610fc60c924fe98c83da83f0aa9",
+      "sha256": "c5b5c604e20184f2c33cd437785714b61d8bfcb4d2853b0f81a0f0993b9fe56f",
       "license": "Complete terms in LICENSE.txt"
     },
     "frontend-design": {
@@ -70,7 +70,7 @@
       "ref": "main",
       "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
       "path": "skills/frontend-design",
-      "sha256": "6fc9946d1ade1273f1b3356fb8da54980dcb547057573e86d4e0aa5fb8ee4499",
+      "sha256": "53bd9dad3c5e8e52e9b8237c15ba78738dcbac0ae3051486c767a69b174c320e",
       "license": "Complete terms in LICENSE.txt"
     },
     "internal-comms": {
@@ -78,7 +78,7 @@
       "ref": "main",
       "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
       "path": "skills/internal-comms",
-      "sha256": "e61719cc56c3f016bf80dd43146fddde805f7dcb528a017a1884357ad9f422cd",
+      "sha256": "8dd70ab479c5f90710ffbd4bae455d1fbc023f4902d15b34093c30b31ae3a303",
       "license": "Complete terms in LICENSE.txt"
     },
     "mcp-builder": {
@@ -86,7 +86,7 @@
       "ref": "main",
       "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
       "path": "skills/mcp-builder",
-      "sha256": "5dad83a1c5288fcff040be55031217a19cdcbcef0de2b2f02fa4c62b8bf325f2",
+      "sha256": "180a417d369c4ab4ec4ca51239673a7755a2e5e7ac9d7a1e668338b9a859bf46",
       "license": "Complete terms in LICENSE.txt"
     },
     "pdf": {
@@ -94,7 +94,7 @@
       "ref": "main",
       "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
       "path": "skills/pdf",
-      "sha256": "0b5273ba062930e02c44c2acae5461ad5df81c0799fbad72b42cbca0473831b4",
+      "sha256": "5f63272242a31325bd3bf0250d1f1ad2ba0671eff964ae9222d2dc80deecb6c4",
       "license": "Complete terms in LICENSE.txt"
     },
     "pptx": {
@@ -102,7 +102,7 @@
       "ref": "main",
       "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
       "path": "skills/pptx",
-      "sha256": "5163b3341ccf619da2ec24063e5c09cb29be126317b991009c6e56bbb62663cd",
+      "sha256": "bea994182558b4cf9c4a9552b075974ed077df3f34b565c163da3fe850ae9af6",
       "license": "Complete terms in LICENSE.txt"
     },
     "skill-creator": {
@@ -110,7 +110,7 @@
       "ref": "main",
       "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
       "path": "skills/skill-creator",
-      "sha256": "0ffd8c25d66905e4124f6bfdebbbf083a92d019acb17ed435f84364196e0fc25",
+      "sha256": "26f3b68905d8b395551f9f3ca8e52762fc33994fabb70b8791aef5ae70a444fd",
       "license": ""
     },
     "slack-gif-creator": {
@@ -118,7 +118,7 @@
       "ref": "main",
       "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
       "path": "skills/slack-gif-creator",
-      "sha256": "9ab366dc9c87502bd0dbb509f5f0f52837548937e3a1489393a1d81e72064780",
+      "sha256": "0942bccaa2bd8c18a385b728b04634100bcbc2db8d9d4556525ee8ca63b6af16",
       "license": "Complete terms in LICENSE.txt"
     },
     "theme-factory": {
@@ -126,7 +126,7 @@
       "ref": "main",
       "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
       "path": "skills/theme-factory",
-      "sha256": "d779b1da62bd324a92a8adb22d2274c1922c7eeee420c742487e63d9bb508428",
+      "sha256": "47c982bc7c5a55f1a2fd15ee71a1138c5ceb6e3237ff4624d230db8acf10cc68",
       "license": "Complete terms in LICENSE.txt"
     },
     "web-artifacts-builder": {
@@ -134,7 +134,7 @@
       "ref": "main",
       "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
       "path": "skills/web-artifacts-builder",
-      "sha256": "936aa46731f7d1d89dbc840cc0232440c8c4a2f490b07b7752395b24c5df90f4",
+      "sha256": "ecbbef732c333001c4248ddedbeccaf046bc46cdb289647745eb48c92b517120",
       "license": "Complete terms in LICENSE.txt"
     },
     "webapp-testing": {
@@ -142,7 +142,7 @@
       "ref": "main",
       "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
       "path": "skills/webapp-testing",
-      "sha256": "37d2e7d2399498ed68cd46386485a5003159155e885169b56d56be283a5b3ae4",
+      "sha256": "bd0b08922f96d221ef2cc456fe53d50e35f41f150cb6969b2dee0714a12acee9",
       "license": "Complete terms in LICENSE.txt"
     },
     "xlsx": {
@@ -150,7 +150,7 @@
       "ref": "main",
       "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
       "path": "skills/xlsx",
-      "sha256": "833aae2269ad18c920647df8f7361178cc1f66b41a800c59866dde88820bdce2",
+      "sha256": "c1ca2d3e1fd86b0e6cc516cdfd77309e1bb95e0b8cf963ea058608f2ed416919",
       "license": "Complete terms in LICENSE.txt"
     },
     "template-skill": {
@@ -158,167 +158,167 @@
       "ref": "main",
       "commit": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
       "path": "template",
-      "sha256": "6a90bfc510a7c8d7f8219611ad79ddd10df833858ec3f3a53f091a88fb2662f1",
+      "sha256": "a86fdaab28ec583f744993daf26787bc6e9ed32ed465e3005ec0a5013d9fbc22",
       "license": ""
     },
     "animate-expo": {
       "source": "https://github.com/emilkowalski/skills.git",
       "ref": "main",
-      "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
       "path": "skills/animate-expo",
-      "sha256": "c12ec3eec9f01aa0cb79cf5e23b0b5decf64d98877b0aa17150756e9b4527ad8",
+      "sha256": "6e27f26783d5723d292b199283e26f370163914168dae6e7bdd5333f23d9af95",
       "license": ""
     },
     "animate": {
       "source": "https://github.com/emilkowalski/skills.git",
       "ref": "main",
-      "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
       "path": "skills/animate",
-      "sha256": "9e1b2abe878b0a7d9b44ba10e535521f7f80ada2fc12258ce68fe2641b9ee33d",
+      "sha256": "657222262b991988736160fec0463951270511d85e239c2e4cd1b03416062533",
       "license": ""
     },
     "animation-performance": {
       "source": "https://github.com/emilkowalski/skills.git",
       "ref": "main",
-      "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
       "path": "skills/animation-performance",
-      "sha256": "48c84bdc12acc61b927b5f0fbe7cfd73d2036b9aeebfc92e24eae8ba3b817b7d",
+      "sha256": "00fc0b3371f0cfea9fe4a2345a802abd1911e63e725a9284f7cd5ec790596c94",
       "license": ""
     },
     "animation-vocabulary": {
       "source": "https://github.com/emilkowalski/skills.git",
       "ref": "main",
-      "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
       "path": "skills/animation-vocabulary",
-      "sha256": "b5fc65c2ec0ac7133c022857eb4a8e248e0c96c6bbcce97030297e1fcb4da1a9",
+      "sha256": "277929a910ac202f47c8912d9bdcd0138e3652ceadb596f23e15696ce000ee3f",
       "license": ""
     },
     "apple-design": {
       "source": "https://github.com/emilkowalski/skills.git",
       "ref": "main",
-      "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
       "path": "skills/apple-design",
-      "sha256": "06f40ea416fd25630d00298654b3020a9af94c574da301e5d56504aa4f114c1e",
+      "sha256": "b78b162c5098067b6319153b267af3e8ed3a1184cc749051e6f7754f7a4a44f3",
       "license": ""
     },
     "ask-emil": {
       "source": "https://github.com/emilkowalski/skills.git",
       "ref": "main",
-      "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
       "path": "skills/ask-emil",
-      "sha256": "1a7862c8b68d44aa154dd62ad75f269791055794b37d50df95581006998c6228",
+      "sha256": "4262fe7cb9e95838109efdab3977520ffcc2c88d114730ae954abb285f411292",
       "license": ""
     },
     "ask-sonner": {
       "source": "https://github.com/emilkowalski/skills.git",
       "ref": "main",
-      "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
       "path": "skills/ask-sonner",
-      "sha256": "d06aa1303d7e4a4cb38d8914969655244b37ad7b60fd800be324c5dfdfa404fc",
+      "sha256": "f4931ff580f164a02140add5e3df5621525bc6ac300b65488bd4bffe7477c122",
       "license": ""
     },
     "break-ui": {
       "source": "https://github.com/emilkowalski/skills.git",
       "ref": "main",
-      "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
       "path": "skills/break-ui",
-      "sha256": "14a2559b0fa2cd2c3ff4553d07a51e403362f20081fbf72359828e1933588e0a",
+      "sha256": "29f9cbf51bc8f437c81f6edbec96fd392d4fec77fefa4454badc5454d386ee90",
       "license": ""
     },
     "choreograph": {
       "source": "https://github.com/emilkowalski/skills.git",
       "ref": "main",
-      "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
       "path": "skills/choreograph",
-      "sha256": "302c61a6a43e7738973a3c5d771f4ca7ca700eb007e6ed805f01e7c5641bbdbe",
+      "sha256": "65806d64093788d39652d2b5281cd9647363db548ba9fed4c20a068bc0970328",
       "license": ""
     },
     "emil-design-eng": {
       "source": "https://github.com/emilkowalski/skills.git",
       "ref": "main",
-      "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
       "path": "skills/emil-design-eng",
-      "sha256": "c2dd9b5b8591bac4a73d0927020cc6080e05b902e1a53b835880ffa99b51c377",
+      "sha256": "67df7338a49aa15c1f4dd658ce172f4b4982e77b67120fd41f3db858451dcc15",
       "license": ""
     },
     "find-animation-opportunities": {
       "source": "https://github.com/emilkowalski/skills.git",
       "ref": "main",
-      "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
       "path": "skills/find-animation-opportunities",
-      "sha256": "7ff1859a33318c18872697c4eb6cd257408b469a107a4523b09e72fbbc7f5912",
+      "sha256": "37c218e2e4e5b7092dbce8f46c76fae6575f1145e3bd5933f9a0167e8bbce8d5",
       "license": ""
     },
     "gestures": {
       "source": "https://github.com/emilkowalski/skills.git",
       "ref": "main",
-      "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
       "path": "skills/gestures",
-      "sha256": "ccaa8be09bc6e0d45aa3f021d98f1e0b80516bab621bcdd57216c3172d16b1f3",
+      "sha256": "187d7ec4b39d73a2bce03493c650cb11786bc99900c2061b0da8d18164cd2343",
       "license": ""
     },
     "improve-animations": {
       "source": "https://github.com/emilkowalski/skills.git",
       "ref": "main",
-      "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
       "path": "skills/improve-animations",
-      "sha256": "e4e03583c8baced28ed5dc6ddcd571185a3a00268a23ca343f51a61bbd7efa77",
+      "sha256": "5dbfc2ca1e0a0907c6aea3d6a93ec5374996daf015eba74f8da80d8441ff964a",
       "license": ""
     },
     "learn-taste": {
       "source": "https://github.com/emilkowalski/skills.git",
       "ref": "main",
-      "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
       "path": "skills/learn-taste",
-      "sha256": "63e422d59aa02ed7cd9a8938c7afc95e15ea342b3df8f974e8dffb28497d7ee7",
+      "sha256": "f03af98c102d1cc8775411716cddfa8e0e0b50bb5745e3b81806f225c4aca375",
       "license": ""
     },
     "mobile-native": {
       "source": "https://github.com/emilkowalski/skills.git",
       "ref": "main",
-      "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
       "path": "skills/mobile-native",
-      "sha256": "24ed6b62af3157e4c90d2a0f769ce3267d8a31397a95e68ab1af78e4dfb6a8ea",
+      "sha256": "c39e136cacc0af78dc597711bf6f05326b38510dde0fdd7021a0a473b6c030cd",
       "license": ""
     },
     "pick-ui-library": {
       "source": "https://github.com/emilkowalski/skills.git",
       "ref": "main",
-      "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
       "path": "skills/pick-ui-library",
-      "sha256": "37b507373c8a819e8e2d58bec573ad3ac0eceeee75913b48c96b55cd91d0a729",
+      "sha256": "cde99c003dd6083cc46e35853700dab31daf11ac7043ff3ffe5272706830a50b",
       "license": ""
     },
     "prototype": {
       "source": "https://github.com/emilkowalski/skills.git",
       "ref": "main",
-      "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
       "path": "skills/prototype",
-      "sha256": "a13499ff298e77bf8cc29efcb279d5fa69c1f3cc9bad6d713b1b2d8243b5b6ef",
+      "sha256": "4a40e3d75d96c27195a31e9cdcef9520f9472c9b69d767426ac24f557b5359d7",
       "license": ""
     },
     "remove-animations": {
       "source": "https://github.com/emilkowalski/skills.git",
       "ref": "main",
-      "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
       "path": "skills/remove-animations",
-      "sha256": "aeb6627b053d3979145b27df8e0a778e1ba6e85ba152555cff8c3dc3edb6f9d0",
+      "sha256": "dc3042876bae15017b9b978031aaed5e88b04e02493342648b37498754493a60",
       "license": ""
     },
     "review-animations": {
       "source": "https://github.com/emilkowalski/skills.git",
       "ref": "main",
-      "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
       "path": "skills/review-animations",
-      "sha256": "721ce4359fe8a28b149fbedbabeb1611e355aadd29068b970e749ab599b41570",
+      "sha256": "8b2821d675fb0b1ecc2e9de2df66e6b38041444ca9990a4c0ec0b4bd3b360ded",
       "license": ""
     },
     "write-swift": {
       "source": "https://github.com/emilkowalski/skills.git",
       "ref": "main",
-      "commit": "64eb3deb9a5fbfa041faf783e0bc3fd635872e9c",
+      "commit": "cdc447ac47ade70daa931b5134a56f9ba0b26e95",
       "path": "skills/write-swift",
-      "sha256": "ea50beb2c9039b80d37f2ab3ec04b97d5e9e2287879a7bf3381211eb6893f525",
+      "sha256": "3549f0e75b00405dcecc3b4b432c1fb0259b2a7bff5f7f503188f789289fc532",
       "license": ""
     }
   }
