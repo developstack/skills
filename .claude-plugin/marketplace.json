@@ -1,7 +1,7 @@
 {
   "name": "developstack-skills",
   "metadata": {
-    "version": "2026-12-17"
+    "version": "2026-12-18"
   },
   "plugins": [
     {
@@ -57,6 +57,7 @@
         "./skills/prototype",
         "./skills/remove-animations",
         "./skills/review-animations",
+        "./skills/ui-research",
         "./skills/write-swift"
       ]
     }
