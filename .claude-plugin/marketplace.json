@@ -1,7 +1,7 @@
 {
   "name": "developstack-skills",
   "metadata": {
-    "version": "2026-12-26"
+    "version": "2026-12-27"
   },
   "plugins": [
     {
@@ -37,8 +37,6 @@
       "description": "",
       "skills": [
         "./skills/animate-expo",
-        "./skills/animate",
-        "./skills/animation-performance",
         "./skills/animation-vocabulary",
         "./skills/apple-design",
         "./skills/ask-emil",
@@ -46,17 +44,13 @@
         "./skills/break-ui",
         "./skills/choreograph",
         "./skills/emil-design-eng",
-        "./skills/find-animation-opportunities",
         "./skills/fix-layout-shift",
         "./skills/gestures",
         "./skills/improve-animations",
-        "./skills/interrupt-ui",
         "./skills/learn-taste",
         "./skills/mobile-native",
         "./skills/pick-ui-library",
         "./skills/prototype",
-        "./skills/remove-animations",
-        "./skills/review-animations",
         "./skills/ui-research",
         "./skills/write-swift"
       ]
